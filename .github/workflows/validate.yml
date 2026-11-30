@@ -1,0 +1,24 @@
+name: validate-builtin-layout-catalog
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: 检查发布远端
+        run: |
+          if git remote -v | grep -qi 'gitee.com'; then
+            echo "发布仓库禁止配置 Gitee 远端；Gitee 同步由网页手动完成。" >&2
+            exit 1
+          fi
+      - name: 校验发布仓库
+        run: python tools/builtin-layout-catalog/validate.py --repo .
+      - name: 运行契约回归
+        run: python -m unittest discover -s tools/builtin-layout-catalog -p 'validate_test.py'

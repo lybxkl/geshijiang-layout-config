@@ -439,5 +439,60 @@ class JsonAndCommandLineTests(unittest.TestCase):
         self.assertNotIn("Traceback", result.stderr)
 
 
+class RepositoryContractTests(unittest.TestCase):
+    def make_repo(self, root: Path, *items) -> None:
+        catalog_path = root / "tools/builtin-layout-catalog/catalog.json"
+        catalog_path.parent.mkdir(parents=True)
+        write_json(catalog_path, make_catalog(*items))
+        for item in items:
+            package_path = root / item["config_path"]
+            package_path.parent.mkdir(parents=True, exist_ok=True)
+            write_json(package_path, make_package(item))
+
+    def test_repo_accepts_contract_files_and_referenced_packages(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            item = make_item()
+            self.make_repo(root, item)
+            self.assertEqual([], validate.validate_repo(root))
+
+    def test_repo_rejects_unexpected_files_and_unreferenced_packages(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.make_repo(root)
+            (root / "unexpected.txt").write_text("x", encoding="utf-8")
+            package_path = root / "layouts/orphan.json"
+            package_path.parent.mkdir(parents=True)
+            write_json(package_path, make_package())
+            errors = validate.validate_repo(root)
+            self.assertTrue(any("白名单外文件" in error for error in errors), errors)
+            self.assertTrue(any("未被目录引用" in error for error in errors), errors)
+
+    def test_repo_rejects_missing_or_mismatched_package(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            item = make_item()
+            self.make_repo(root, item)
+            package_path = root / item["config_path"]
+            package_path.unlink()
+            self.assertTrue(any("无法读取" in error for error in validate.validate_repo(root)))
+            package = make_package(item)
+            package["config_sha256"] = "0" * 64
+            write_json(package_path, package)
+            self.assertTrue(any("不一致" in error for error in validate.validate_repo(root)))
+
+    def test_repo_rejects_gitee_remote(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.make_repo(root)
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            subprocess.run(
+                ["git", "remote", "add", "origin", "https://gitee.com/Ljolan/geshijiang-layout-config.git"],
+                cwd=root,
+                check=True,
+            )
+            self.assertTrue(any("禁止配置 Gitee 远端" in error for error in validate.validate_repo(root)))
+
+
 if __name__ == "__main__":
     unittest.main()

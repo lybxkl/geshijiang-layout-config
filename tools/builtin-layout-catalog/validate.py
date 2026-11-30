@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -74,6 +75,16 @@ RFC3339_PATTERN = re.compile(
 )
 HTTPS_PATTERN = re.compile(r"https://", re.IGNORECASE)
 INVALID_ESCAPE_PATTERN = re.compile(r"%(?![0-9A-Fa-f]{2})")
+REPO_CONTRACT_FILES = frozenset(
+    {
+        "tools/builtin-layout-catalog/catalog.json",
+        "tools/builtin-layout-catalog/schema.json",
+        "tools/builtin-layout-catalog/validate.py",
+        "tools/builtin-layout-catalog/validate_test.py",
+        ".github/workflows/validate.yml",
+        ".gitignore",
+    }
+)
 
 
 class ContractError(ValueError):
@@ -568,6 +579,69 @@ def _catalog_item(catalog, item_id):
     return [item for item in catalog.get("items", []) if isinstance(item, dict) and item.get("id") == item_id]
 
 
+def validate_repo(repo: Path) -> list[str]:
+    """校验发布仓库文件白名单、目录引用与配置包摘要。"""
+    errors: list[str] = []
+    repo = repo.resolve()
+    catalog_path = repo / "tools/builtin-layout-catalog/catalog.json"
+    try:
+        catalog = read_json(catalog_path, max_bytes=MAX_CATALOG_BYTES)
+    except ContractError as exc:
+        return [str(exc)]
+    errors.extend(validate_catalog(catalog))
+
+    referenced: set[str] = set()
+    for item in catalog.get("items", []):
+        if not isinstance(item, dict) or not isinstance(item.get("config_path"), str):
+            continue
+        relative = item["config_path"]
+        package_path = (repo / relative).resolve()
+        try:
+            package_path.relative_to(repo)
+        except ValueError:
+            errors.append(f"配置路径越出发布仓库：{relative}")
+            continue
+        referenced.add(relative)
+        try:
+            package = read_json(package_path, preserve_numbers=True, max_bytes=MAX_PACKAGE_BYTES)
+        except ContractError as exc:
+            errors.append(f"{relative}：{exc}")
+            continue
+        errors.extend(f"{relative}：{error}" for error in validate_package(package, item))
+
+    for path in sorted(repo.rglob("*")):
+        if ".git" in path.parts or not path.is_file():
+            continue
+        relative = path.relative_to(repo).as_posix()
+        if path.is_symlink():
+            errors.append(f"发布仓库禁止符号链接：{relative}")
+            continue
+        if relative in REPO_CONTRACT_FILES:
+            continue
+        if relative.startswith("layouts/") and relative.endswith(".json"):
+            if relative not in referenced:
+                errors.append(f"配置包未被目录引用：{relative}")
+            continue
+        errors.append(f"发布仓库包含白名单外文件：{relative}")
+
+    try:
+        result = subprocess.run(
+            ["git", "-C", str(repo), "remote", "-v"],
+            check=False,
+            capture_output=True,
+            text=True,
+            timeout=10,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        result = None
+    if result is not None and result.returncode == 0:
+        for line in result.stdout.splitlines():
+            if "gitee.com" in line.lower():
+                errors.append("发布仓库禁止配置 Gitee 远端；Gitee 同步由网页手动完成。")
+                break
+    return errors
+
+
 def main(argv=None) -> int:
     parser = ChineseArgumentParser(
         description="校验内置版式远端目录或单个配置包。",
@@ -575,6 +649,7 @@ def main(argv=None) -> int:
     )
     parser.add_argument("-h", "--help", action="help", help="显示帮助并退出。")
     parser.add_argument("--package", type=Path, metavar="文件", help="校验单个配置包 JSON 文件。")
+    parser.add_argument("--repo", type=Path, metavar="目录", help="校验发布仓库文件白名单、配置包与远端。")
     parser.add_argument(
         "--catalog",
         type=Path,
@@ -582,6 +657,15 @@ def main(argv=None) -> int:
         help="指定目录文件；默认校验脚本旁的 catalog.json，也可用于核对配置包身份。",
     )
     args = parser.parse_args(argv)
+
+    if args.repo is not None:
+        repo = args.repo.resolve()
+        errors = validate_repo(repo)
+        if errors:
+            _report_errors("发布仓库", repo, errors)
+            return 1
+        print(f"发布仓库校验通过：{repo}")
+        return 0
 
     if args.package is not None:
         package_path = args.package.resolve()
