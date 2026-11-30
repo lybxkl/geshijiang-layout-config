@@ -1,0 +1,365 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "内置版式远端目录与配置包契约",
+  "description": "约束内置版式目录及单个版式配置包的结构、身份和摘要格式。",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/catalog"
+    },
+    {
+      "$ref": "#/$defs/package"
+    }
+  ],
+  "$defs": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "identifier": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "rfc3339": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "httpsUrl": {
+      "type": "string",
+      "format": "uri",
+      "maxLength": 2048,
+      "pattern": "^[Hh][Tt][Tt][Pp][Ss]://"
+    },
+    "configPath": {
+      "type": "string",
+      "maxLength": 300,
+      "description": "layouts/ 下的相对 JSON 路径，不得包含反斜杠、..、百分号转义、网址或片段标识。",
+      "pattern": "^(?!.*://)(?!.*[%?#])(?!.*\\/\\.{1,2}(?:\\/|$))layouts/(?:[^/\\\\]+/)*[^/\\\\]+\\.json$",
+      "not": {
+        "pattern": "[\\u0000-\\u001F\\u007F-\\u009F]"
+      }
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "school_name",
+        "college_name",
+        "major_name",
+        "publication_name",
+        "degree_level",
+        "year_from",
+        "year_to",
+        "use_stage",
+        "locale"
+      ],
+      "properties": {
+        "school_name": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "college_name": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "major_name": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "publication_name": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "degree_level": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "year_from": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "year_to": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "use_stage": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "locale": {
+          "type": "string",
+          "maxLength": 120
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "official_source_confirmed",
+        "strict_config_validated",
+        "real_paper_trial",
+        "content_protection_checked",
+        "wps_visual_accepted",
+        "evidence_url",
+        "verified_at",
+        "note"
+      ],
+      "properties": {
+        "official_source_confirmed": {
+          "type": "boolean",
+          "const": true
+        },
+        "strict_config_validated": {
+          "type": "boolean",
+          "const": true
+        },
+        "real_paper_trial": {
+          "type": "boolean",
+          "const": true
+        },
+        "content_protection_checked": {
+          "type": "boolean",
+          "const": true
+        },
+        "wps_visual_accepted": {
+          "type": "boolean",
+          "const": true
+        },
+        "evidence_url": {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        "verified_at": {
+          "$ref": "#/$defs/rfc3339"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 500
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "category",
+        "title",
+        "summary",
+        "doc_type",
+        "profile_id",
+        "scope",
+        "tags",
+        "config_path",
+        "config_sha256",
+        "sort_order",
+        "verification"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "school",
+            "journal"
+          ]
+        },
+        "category": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500,
+          "pattern": "\\S"
+        },
+        "doc_type": {
+          "type": "string"
+        },
+        "profile_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "tags": {
+          "type": "array",
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 24,
+            "pattern": "\\S"
+          }
+        },
+        "config_path": {
+          "$ref": "#/$defs/configPath"
+        },
+        "config_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "sort_order": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "verification": {
+          "$ref": "#/$defs/verification"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "const": "school"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "category": {
+                "enum": [
+                  "general",
+                  "humanities",
+                  "stem",
+                  "medicine",
+                  "arts",
+                  "other"
+                ]
+              },
+              "doc_type": {
+                "const": "thesis"
+              },
+              "scope": {
+                "properties": {
+                  "school_name": {
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "const": "journal"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "category": {
+                "enum": [
+                  "humanities",
+                  "natural_science",
+                  "engineering",
+                  "medicine",
+                  "arts",
+                  "comprehensive",
+                  "other"
+                ]
+              },
+              "doc_type": {
+                "const": "journal"
+              },
+              "scope": {
+                "properties": {
+                  "publication_name": {
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "catalog": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "generated_at",
+        "items"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schemaVersion"
+        },
+        "generated_at": {
+          "$ref": "#/$defs/rfc3339"
+        },
+        "items": {
+          "type": "array",
+          "maxItems": 500,
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        }
+      }
+    },
+    "package": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "item_id",
+        "doc_type",
+        "profile_id",
+        "config_sha256",
+        "config"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schemaVersion"
+        },
+        "item_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "doc_type": {
+          "type": "string"
+        },
+        "profile_id": {
+          "type": "string"
+        },
+        "config_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "config": {
+          "type": "object",
+          "minProperties": 1,
+          "description": "摘要按对象键排序、数组保序、无空白、UTF-8、不转义 HTML 的 JSON 计算；数字保留原始字面量，字符串按 Go encoding/json 规则转义。"
+        }
+      }
+    }
+  }
+}
