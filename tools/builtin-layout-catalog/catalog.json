@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T02:58:35Z",
+  "generated_at": "2026-12-01T03:56:44Z",
   "items": [
     {
       "id": "tsinghua-thesis",
@@ -1026,6 +1026,201 @@
         "evidence_url": "https://github.com/CodingYuanLiu/JOS-Template",
         "verified_at": "2026-12-01T02:58:35Z",
         "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+      }
+    },
+    {
+      "id": "acta-physica-sinica-zh",
+      "kind": "journal",
+      "category": "natural_science",
+      "title": "物理学报",
+      "summary": "依据《物理学报》LaTeX 模板当前版本整理的单栏投稿版式：A4 四边 2 cm，正文 10 磅宋体、1.5 倍行距、首行缩进 2 字符；一级标题四号黑体左对齐，二、三级标题小四宋体；中文标题三号黑体居中，作者四号仿宋，摘要小四宋体；页脚居中页码，无页眉。模板为单栏通排，与出版版的双栏不同。",
+      "doc_type": "journal",
+      "profile_id": "journal.default",
+      "scope": {
+        "school_name": "",
+        "college_name": "",
+        "major_name": "",
+        "publication_name": "物理学报",
+        "degree_level": "",
+        "year_from": 2026,
+        "year_to": 2026,
+        "use_stage": "期刊投稿",
+        "locale": "zh-CN"
+      },
+      "tags": [
+        "期刊版式",
+        "中文期刊",
+        "LaTeX 模板",
+        "物理"
+      ],
+      "config_path": "layouts/journals/acta-physica-sinica-zh.json",
+      "sort_order": 28,
+      "config_sha256": "bc92c615dc5ea4610fe55cfd57df0fe9f6daf4869853e5f1190f8311df9ae7c6",
+      "verification": {
+        "official_source_confirmed": true,
+        "strict_config_validated": true,
+        "real_paper_trial": false,
+        "content_protection_checked": false,
+        "wps_visual_accepted": false,
+        "evidence_url": "https://github.com/ddddavid-he/LaTeXTemplate_ActaPhysicaSinica",
+        "verified_at": "2026-12-01T03:56:44Z",
+        "note": "版面参数逐项取自模板仓库当前版 acta_physica_sinica.sty 与 template.tex（geometry 四边 2 cm、linespread 1.5、ctexset 标题层级）；单栏为模板原状，出版版为双栏。尚未做真实论文试排、内容保护核对与 WPS 视觉验收。"
+      }
+    },
+    {
+      "id": "cjome-zh",
+      "kind": "journal",
+      "category": "engineering",
+      "title": "机械工程学报",
+      "summary": "依据《机械工程学报》（CJOME）LaTeX 模板当前版本整理的单栏投稿版式：A4，左右 1.96 cm、上下 2.16 cm；正文 10 磅宋体、1.3 倍行距、首行缩进 2 字符；一级标题 14.5 磅宋体左对齐，二级标题 10 磅黑体；页眉居中刊名并带下框线，页脚补居中页码。出版版为双栏。",
+      "doc_type": "journal",
+      "profile_id": "journal.default",
+      "scope": {
+        "school_name": "",
+        "college_name": "",
+        "major_name": "",
+        "publication_name": "机械工程学报",
+        "degree_level": "",
+        "year_from": 2026,
+        "year_to": 2026,
+        "use_stage": "期刊投稿",
+        "locale": "zh-CN"
+      },
+      "tags": [
+        "期刊版式",
+        "中文期刊",
+        "LaTeX 模板",
+        "机械工程"
+      ],
+      "config_path": "layouts/journals/cjome-zh.json",
+      "sort_order": 29,
+      "config_sha256": "d48a40aad53d24e9aae2e280d632f82beb1023178eadb7e681d2c8cc9d13a45e",
+      "verification": {
+        "official_source_confirmed": true,
+        "strict_config_validated": true,
+        "real_paper_trial": false,
+        "content_protection_checked": false,
+        "wps_visual_accepted": false,
+        "evidence_url": "https://github.com/LittleYe233/CJOME-latex-template",
+        "verified_at": "2026-12-01T03:56:44Z",
+        "note": "参数取自 chinese-journal-of-mechanical-engineering.cls（geometry 0.77 in/0.85 in、titleformat 与 fancyhdr 设置）。模板未设页码，这里补页脚居中页码；标题 14.4 磅取 14.5 磅。尚未做真实论文试排、内容保护核对与 WPS 视觉验收。"
+      }
+    },
+    {
+      "id": "elsevier-journal-single-column-en",
+      "kind": "journal",
+      "category": "comprehensive",
+      "title": "Elsevier 期刊（单栏）",
+      "summary": "依据 Elsevier 官方 elsarticle 类 3p 单栏整页设置：A4，版心 468×622 磅（左右边距约 2.25 cm、上下约 3.88 cm）；正文 10 磅 Times、12 磅固定行距、首行缩进 1.5 字符；一级标题 10 磅加粗，二、三级标题模板用斜体，Word 版式按不加粗录入；页脚居中页码。适用于用 elsarticle 投稿的 Elsevier 期刊单栏稿。",
+      "doc_type": "journal",
+      "profile_id": "journal.default",
+      "scope": {
+        "school_name": "",
+        "college_name": "",
+        "major_name": "",
+        "publication_name": "Elsevier 期刊",
+        "degree_level": "",
+        "year_from": 2026,
+        "year_to": 2026,
+        "use_stage": "期刊投稿",
+        "locale": "en-US"
+      },
+      "tags": [
+        "期刊版式",
+        "英文期刊",
+        "LaTeX 模板",
+        "Elsevier"
+      ],
+      "config_path": "layouts/journals/elsevier-journal-single-column-en.json",
+      "sort_order": 30,
+      "config_sha256": "d25cc4dd1b5004a4b14f2789ad5d7f2d2578c6b39a75434f08b62c3bb515ad4b",
+      "verification": {
+        "official_source_confirmed": true,
+        "strict_config_validated": true,
+        "real_paper_trial": false,
+        "content_protection_checked": false,
+        "wps_visual_accepted": false,
+        "evidence_url": "https://ctan.org/pkg/elsarticle",
+        "verified_at": "2026-12-01T03:56:44Z",
+        "note": "参数取自 elsarticle 3.5（elsarticle.dtx）jtype=3 单栏页面设置与标题定义；斜体标题在版式中按不加粗录入。尚未做真实论文试排、内容保护核对与 WPS 视觉验收。"
+      }
+    },
+    {
+      "id": "jmlr-en",
+      "kind": "journal",
+      "category": "natural_science",
+      "title": "机器学习研究杂志（JMLR）",
+      "summary": "依据 JMLR 官方 jmlr2e 样式文件：Letter 纸（21.59×27.94 cm），版心 6×8.5 英寸，左右边距 3.18 cm、上下约 3.2 cm；正文 11 磅、13.6 磅固定行距、首行缩进 1.5 字符；一级标题 14.5 磅加粗，二级 11 磅加粗，三级小型大写按不加粗录入；页眉居中刊名，页脚居中页码。",
+      "doc_type": "journal",
+      "profile_id": "journal.default",
+      "scope": {
+        "school_name": "",
+        "college_name": "",
+        "major_name": "",
+        "publication_name": "Journal of Machine Learning Research",
+        "degree_level": "",
+        "year_from": 2026,
+        "year_to": 2026,
+        "use_stage": "期刊投稿",
+        "locale": "en-US"
+      },
+      "tags": [
+        "期刊版式",
+        "英文期刊",
+        "LaTeX 模板",
+        "机器学习"
+      ],
+      "config_path": "layouts/journals/jmlr-en.json",
+      "sort_order": 31,
+      "config_sha256": "25fb854f7dc66ec9cacb03a01c4ec1206166a7e2ac2755489059dd342836ae00",
+      "verification": {
+        "official_source_confirmed": true,
+        "strict_config_validated": true,
+        "real_paper_trial": false,
+        "content_protection_checked": false,
+        "wps_visual_accepted": false,
+        "evidence_url": "https://github.com/JmlrOrg/jmlr-style-file",
+        "verified_at": "2026-12-01T03:56:44Z",
+        "note": "参数取自 JmlrOrg/jmlr-style-file 当前版 jmlr2e.sty（oddsidemargin .25in、textwidth 6in、textheight 8.5in、section/subsection 定义）与官方 sample.tex 的 11 pt 设置；三级小型大写在 Word 版式中按不加粗录入。尚未做真实论文试排、内容保护核对与 WPS 视觉验收。"
+      }
+    },
+    {
+      "id": "springer-journal-single-column-en",
+      "kind": "journal",
+      "category": "comprehensive",
+      "title": "Springer 期刊（单栏）",
+      "summary": "依据 Springer Nature 官方 sn-jnl 类默认单栏版：A4，版心 31 pc×194.25 mm（左右边距约 3.94 cm、上边距 2.6 cm），页面下部预留约 7.7 cm 给开放获取与版权信息，页码位于距底边约 6.9 cm；正文 10 磅、12 磅固定行距；一级标题 12 磅加粗，二级 10 磅加粗。适用于 Springer 各刊的单栏投稿稿。",
+      "doc_type": "journal",
+      "profile_id": "journal.default",
+      "scope": {
+        "school_name": "",
+        "college_name": "",
+        "major_name": "",
+        "publication_name": "Springer 期刊",
+        "degree_level": "",
+        "year_from": 2026,
+        "year_to": 2026,
+        "use_stage": "期刊投稿",
+        "locale": "en-US"
+      },
+      "tags": [
+        "期刊版式",
+        "英文期刊",
+        "LaTeX 模板",
+        "Springer"
+      ],
+      "config_path": "layouts/journals/springer-journal-single-column-en.json",
+      "sort_order": 32,
+      "config_sha256": "70eb7de1214a750348d1edb2949470e445a93e44a6a0f2d5d8d9eb51b1c3f2da",
+      "verification": {
+        "official_source_confirmed": true,
+        "strict_config_validated": true,
+        "real_paper_trial": false,
+        "content_protection_checked": false,
+        "wps_visual_accepted": false,
+        "evidence_url": "https://github.com/myst-templates/springer",
+        "verified_at": "2026-12-01T03:56:44Z",
+        "note": "参数取自 sn-jnl.cls 单栏分支的 geometry（top 26 mm、text 31 pc×194.25 mm、footskip 10 mm），并用官方示例 PDF 核对正文块底 220 mm、页码 228 mm；类文件为 Springer Nature 官方 sn-jnl.cls 的公开镜像副本。底部预留区域按模板保留。尚未做真实论文试排、内容保护核对与 WPS 视觉验收。"
       }
     }
   ]
