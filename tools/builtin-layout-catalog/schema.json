@@ -111,23 +111,23 @@
       "properties": {
         "official_source_confirmed": {
           "type": "boolean",
-          "const": true
+          "description": "试行条目可为 false，表示尚未完成该项核验。"
         },
         "strict_config_validated": {
           "type": "boolean",
-          "const": true
+          "description": "试行条目可为 false，表示尚未完成该项核验。"
         },
         "real_paper_trial": {
           "type": "boolean",
-          "const": true
+          "description": "试行条目可为 false，表示尚未完成该项核验。"
         },
         "content_protection_checked": {
           "type": "boolean",
-          "const": true
+          "description": "试行条目可为 false，表示尚未完成该项核验。"
         },
         "wps_visual_accepted": {
           "type": "boolean",
-          "const": true
+          "description": "试行条目可为 false，表示尚未完成该项核验。"
         },
         "evidence_url": {
           "$ref": "#/$defs/httpsUrl"

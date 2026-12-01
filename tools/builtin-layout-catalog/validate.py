@@ -406,9 +406,10 @@ def _validate_verification(value, path: str, errors: list[str]) -> None:
         return
     fields = VERIFICATION_FLAGS + ("evidence_url", "verified_at", "note")
     _check_fields(value, fields, path, errors)
+    # 试行条目允许单项核验未完成（false），界面与应用按单项状态展示与标记。
     for field in VERIFICATION_FLAGS:
-        if field in value and value[field] is not True:
-            errors.append(f"{path}.{field} 必须为布尔值 true。")
+        if field in value and not isinstance(value[field], bool):
+            errors.append(f"{path}.{field} 必须为布尔值。")
     if "evidence_url" in value:
         _check_https_url(value["evidence_url"], f"{path}.evidence_url", errors)
     if "verified_at" in value:

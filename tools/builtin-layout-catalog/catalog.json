@@ -1,5 +1,158 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T11:02:28Z",
-  "items": []
+  "generated_at": "2026-12-01T02:00:45Z",
+  "items": [
+    {
+      "id": "tsinghua-thesis",
+      "kind": "school",
+      "category": "general",
+      "title": "清华大学研究生学位论文",
+      "summary": "依据清华 TUNA 维护的 thuthesis 模板整理：A4 四边 3 cm 页边距，正文小四宋体、20 磅固定行距，章标题黑体三号居中，节标题黑体四号，小节标题黑体 13 磅，页眉章标题五号居中，页码五号居中、前置部分用罗马数字。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "doc_type": "thesis",
+      "profile_id": "thesis.default",
+      "scope": {
+        "school_name": "清华大学",
+        "college_name": "",
+        "major_name": "",
+        "publication_name": "",
+        "degree_level": "研究生",
+        "year_from": 2026,
+        "year_to": 2026,
+        "use_stage": "学位论文",
+        "locale": "zh-CN"
+      },
+      "tags": [
+        "学位论文",
+        "研究生",
+        "LaTeX 模板"
+      ],
+      "config_path": "layouts/schools/tsinghua-thesis.json",
+      "sort_order": 1,
+      "config_sha256": "e7a4d925f1c35652d49a8fd7f1c7d678f01928012e880a3e072555a7d4825260",
+      "verification": {
+        "official_source_confirmed": true,
+        "strict_config_validated": true,
+        "real_paper_trial": false,
+        "content_protection_checked": false,
+        "wps_visual_accepted": false,
+        "evidence_url": "https://github.com/tuna/thuthesis",
+        "verified_at": "2026-12-01T02:00:45Z",
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+      }
+    },
+    {
+      "id": "ustc-thesis",
+      "kind": "school",
+      "category": "general",
+      "title": "中国科学技术大学研究生学位论文",
+      "summary": "依据中国科学技术大学 ustctug 维护的 ustcthesis 模板整理：上下边距 2.54 cm、左右 3.17 cm，正文小四宋体、20 磅固定行距，章标题黑体三号居中，节标题黑体四号，小节标题黑体 13 磅，页眉章标题五号居中，页码五号居中、前置部分用罗马数字。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "doc_type": "thesis",
+      "profile_id": "thesis.default",
+      "scope": {
+        "school_name": "中国科学技术大学",
+        "college_name": "",
+        "major_name": "",
+        "publication_name": "",
+        "degree_level": "研究生",
+        "year_from": 2026,
+        "year_to": 2026,
+        "use_stage": "学位论文",
+        "locale": "zh-CN"
+      },
+      "tags": [
+        "学位论文",
+        "研究生",
+        "LaTeX 模板"
+      ],
+      "config_path": "layouts/schools/ustc-thesis.json",
+      "sort_order": 2,
+      "config_sha256": "e8f9ce9354f0009cc258b36c018ca92f3df35414b9441d4fe0a6f8c3a899ac52",
+      "verification": {
+        "official_source_confirmed": true,
+        "strict_config_validated": true,
+        "real_paper_trial": false,
+        "content_protection_checked": false,
+        "wps_visual_accepted": false,
+        "evidence_url": "https://github.com/ustctug/ustcthesis",
+        "verified_at": "2026-12-01T02:00:45Z",
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+      }
+    },
+    {
+      "id": "hit-thesis",
+      "kind": "school",
+      "category": "general",
+      "title": "哈尔滨工业大学研究生学位论文（哈尔滨本部）",
+      "summary": "依据哈尔滨工业大学 hithesis 模板整理：版心 150×236 mm，页边距上下 3.05 cm、左右 3 cm，正文小四宋体、20.5 磅固定行距，章标题黑体小二居中，节标题黑体 15 磅加粗、小节标题黑体 14 磅加粗，页眉章标题小五居中，页码小五居中。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "doc_type": "thesis",
+      "profile_id": "thesis.default",
+      "scope": {
+        "school_name": "哈尔滨工业大学",
+        "college_name": "",
+        "major_name": "",
+        "publication_name": "",
+        "degree_level": "研究生",
+        "year_from": 2026,
+        "year_to": 2026,
+        "use_stage": "学位论文",
+        "locale": "zh-CN"
+      },
+      "tags": [
+        "学位论文",
+        "研究生",
+        "LaTeX 模板"
+      ],
+      "config_path": "layouts/schools/hit-thesis.json",
+      "sort_order": 3,
+      "config_sha256": "8253f4313b225271a2b7fc55224dea8e8c49b54c7c4f43eeecd2d642997ce056",
+      "verification": {
+        "official_source_confirmed": true,
+        "strict_config_validated": true,
+        "real_paper_trial": false,
+        "content_protection_checked": false,
+        "wps_visual_accepted": false,
+        "evidence_url": "https://github.com/hithesis/hithesis",
+        "verified_at": "2026-12-01T02:00:45Z",
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+      }
+    },
+    {
+      "id": "seu-thesis",
+      "kind": "school",
+      "category": "general",
+      "title": "东南大学硕士学位论文",
+      "summary": "依据东南大学 seuthesis-word Word 模板整理：A4 四边 2 cm 页边距，正文小四宋体、1.5 倍行距，章标题黑体三号加粗居中，节标题宋体四号加粗，小节标题黑体小四，扉页与前置页眉为校名、正文页眉引用章标题，页码小五居中。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "doc_type": "thesis",
+      "profile_id": "thesis.default",
+      "scope": {
+        "school_name": "东南大学",
+        "college_name": "",
+        "major_name": "",
+        "publication_name": "",
+        "degree_level": "硕士",
+        "year_from": 2026,
+        "year_to": 2026,
+        "use_stage": "学位论文",
+        "locale": "zh-CN"
+      },
+      "tags": [
+        "学位论文",
+        "硕士",
+        "Word 模板"
+      ],
+      "config_path": "layouts/schools/seu-thesis.json",
+      "sort_order": 4,
+      "config_sha256": "2c3efb597ff58f35497ab41d04104d135ed89d653b8aabaf96da5f49620aa10d",
+      "verification": {
+        "official_source_confirmed": true,
+        "strict_config_validated": true,
+        "real_paper_trial": false,
+        "content_protection_checked": false,
+        "wps_visual_accepted": false,
+        "evidence_url": "https://github.com/seuthesis-word/seuthesis-word.github.io",
+        "verified_at": "2026-12-01T02:00:45Z",
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+      }
+    }
+  ]
 }

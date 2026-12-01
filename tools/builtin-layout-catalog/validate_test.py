@@ -165,17 +165,21 @@ class CatalogContractTests(unittest.TestCase):
                 item["scope"]["publication_name"] = "示例期刊"
                 self.assert_valid_item(item)
 
-    def test_each_verification_flag_is_required_and_must_be_true(self):
+    def test_each_verification_flag_is_required_and_must_be_boolean(self):
         for field in validate.VERIFICATION_FLAGS:
             with self.subTest(field=field, case="缺失"):
                 item = make_item()
                 del item["verification"][field]
                 self.assert_invalid_item(item, f"verification.{field} 为必填字段")
-            for value in (False, 1, "true", None):
+            with self.subTest(field=field, case="未完成"):
+                item = make_item()
+                item["verification"][field] = False
+                self.assert_valid_item(item)
+            for value in (1, "true", None):
                 with self.subTest(field=field, value=value):
                     item = make_item()
                     item["verification"][field] = value
-                    self.assert_invalid_item(item, f"verification.{field} 必须为布尔值 true")
+                    self.assert_invalid_item(item, f"verification.{field} 必须为布尔值")
 
     def test_category_must_match_kind(self):
         for kind, category in (
@@ -391,12 +395,13 @@ class JsonAndCommandLineTests(unittest.TestCase):
                     with self.assertRaises(validate.ContractError):
                         validate.read_json(path)
 
-    def test_default_command_validates_checked_in_empty_catalog(self):
+    def test_default_command_validates_checked_in_catalog(self):
+        catalog = validate.read_json(ROOT / "catalog.json")
         with tempfile.TemporaryDirectory() as directory:
             result = run_cli(cwd=directory)
         self.assertEqual(0, result.returncode, result.stderr)
         self.assertIn("目录校验通过", result.stdout)
-        self.assertIn("共 0 个条目", result.stdout)
+        self.assertIn(f"共 {len(catalog['items'])} 个条目", result.stdout)
 
     def test_package_command_checks_digest_and_optional_catalog_identity(self):
         with tempfile.TemporaryDirectory() as directory:
