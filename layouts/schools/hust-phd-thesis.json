@@ -1,0 +1,913 @@
+{
+  "schema_version": 1,
+  "item_id": "hust-phd-thesis",
+  "doc_type": "thesis",
+  "profile_id": "thesis.default",
+  "config_sha256": "27485f8c432806e5aef5e08b4feb6d4881fced6f18d41d863f7414299f71ad55",
+  "config": {
+    "abstractSpec": {
+      "clean": false,
+      "contentStyle": {
+        "alignment": "both",
+        "font": {
+          "ascii": "Times New Roman",
+          "eastAsia": "宋体",
+          "isBold": null,
+          "sz": 24
+        },
+        "fontEn": {
+          "ascii": "Times New Roman",
+          "eastAsia": "Times New Roman",
+          "isBold": null,
+          "sz": 24
+        },
+        "ind": {
+          "firstLineChars": 200,
+          "hanging": null,
+          "left": 0,
+          "right": 0
+        },
+        "rowSpacing": {
+          "after": 0,
+          "afterLine": 0,
+          "before": 0,
+          "beforeLine": 0,
+          "line": 462,
+          "lineRule": "exact"
+        }
+      },
+      "enabled": true,
+      "titleStyle": {
+        "alignment": "center",
+        "font": {
+          "ascii": "Times New Roman",
+          "eastAsia": "黑体",
+          "isBold": false,
+          "sz": 32
+        },
+        "fontEn": {
+          "ascii": "Times New Roman",
+          "eastAsia": "Times New Roman",
+          "isBold": true,
+          "sz": 32
+        },
+        "ind": {
+          "firstLineChars": 0,
+          "hanging": null,
+          "left": 0,
+          "right": 0
+        },
+        "rowSpacing": {
+          "after": 0,
+          "afterLine": 0,
+          "before": 0,
+          "beforeLine": 0,
+          "line": 240,
+          "lineRule": "auto"
+        }
+      },
+      "titleText": "摘要",
+      "titleTextEn": "ABSTRACT"
+    },
+    "author": {
+      "alignment": "center",
+      "alignmentEn": "center",
+      "clean": false,
+      "contentFont": null,
+      "enabled": true,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 24
+      },
+      "fontEn": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 24
+      },
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "indEn": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "labelFont": null,
+      "labelText": "",
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      },
+      "rowSpacingEn": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      }
+    },
+    "catalogue": {
+      "anchorText": "",
+      "applyMode": "preserve",
+      "cleanupMode": "none",
+      "entryAlignment": "left",
+      "entryRowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 360,
+        "lineRule": "auto"
+      },
+      "fieldUpdateOnOpen": "preserve",
+      "level1Font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "黑体",
+        "isBold": true,
+        "sz": 24
+      },
+      "level1Indent": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "level2Font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 21
+      },
+      "level2Indent": {
+        "firstLineChars": 200,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "level3Font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 21
+      },
+      "level3Indent": {
+        "firstLineChars": 400,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "levels": 3,
+      "moduleEnabled": true,
+      "pageNumberLeader": "dots",
+      "position": "before_level1_1",
+      "showPageNumbers": true,
+      "title": "目录",
+      "titleAlignment": "center",
+      "titleFont": {
+        "ascii": "Times New Roman",
+        "eastAsia": "黑体",
+        "isBold": true,
+        "sz": 30
+      }
+    },
+    "content": {
+      "alignment": "both",
+      "clean": false,
+      "cleanEmptyParagraphs": false,
+      "cleanHardFormat": true,
+      "enabled": true,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 24
+      },
+      "ind": {
+        "firstLineChars": 200,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "keepBold": true,
+      "keepItalic": true,
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 462,
+        "lineRule": "exact"
+      }
+    },
+    "custom": {
+      "appendix": {
+        "alignment": "center",
+        "baseOn": "level1",
+        "clean": false,
+        "font": {
+          "ascii": "Times New Roman",
+          "eastAsia": "黑体",
+          "isBold": true,
+          "sz": 32
+        },
+        "ind": {
+          "firstLineChars": 0,
+          "hanging": null,
+          "left": 0,
+          "right": 0
+        },
+        "matchText": "",
+        "name": "附录",
+        "pageBreakBefore": true,
+        "rowSpacing": {
+          "after": 0,
+          "afterLine": 0,
+          "before": 0,
+          "beforeLine": 0,
+          "line": 240,
+          "lineRule": "auto"
+        },
+        "styleId": "AppendixTitle"
+      },
+      "coverInfo": {
+        "alignment": "center",
+        "baseOn": "",
+        "clean": false,
+        "font": {
+          "ascii": "Times New Roman",
+          "eastAsia": "宋体",
+          "isBold": null,
+          "sz": 24
+        },
+        "ind": {
+          "firstLineChars": 0,
+          "hanging": null,
+          "left": 0,
+          "right": 0
+        },
+        "matchText": "",
+        "name": "封面信息",
+        "pageBreakBefore": false,
+        "rowSpacing": {
+          "after": 0,
+          "afterLine": 0,
+          "before": 0,
+          "beforeLine": 0,
+          "line": 240,
+          "lineRule": "auto"
+        },
+        "styleId": "CoverInfo"
+      },
+      "declaration": {
+        "alignment": "center",
+        "baseOn": "level1",
+        "clean": false,
+        "font": {
+          "ascii": "Times New Roman",
+          "eastAsia": "黑体",
+          "isBold": true,
+          "sz": 32
+        },
+        "ind": {
+          "firstLineChars": 0,
+          "hanging": null,
+          "left": 0,
+          "right": 0
+        },
+        "matchText": "",
+        "name": "声明",
+        "pageBreakBefore": true,
+        "rowSpacing": {
+          "after": 0,
+          "afterLine": 0,
+          "before": 0,
+          "beforeLine": 0,
+          "line": 240,
+          "lineRule": "auto"
+        },
+        "styleId": "DeclarationTitle"
+      }
+    },
+    "customFrontMatter": [],
+    "endnote": {
+      "alignment": "left",
+      "clean": false,
+      "cleanLineBreaks": false,
+      "displayLocation": "sectEnd",
+      "enabled": false,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 18
+      },
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "numFormat": "lowerRoman",
+      "openHyperlink": null,
+      "refSeparator": null,
+      "refSize": 18,
+      "restart": "continuous",
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      },
+      "start": 1
+    },
+    "equation": {
+      "alignment": "center",
+      "autoNumber": false,
+      "chapterNumber": 1,
+      "clean": false,
+      "font": "Cambria Math",
+      "fontSize": 24,
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "normalize": false,
+      "numberStart": 1,
+      "numberStyle": "paren",
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      }
+    },
+    "fontColor": "",
+    "footer": {
+      "alignment": "center",
+      "autoAdd": true,
+      "bodyFormat": "decimal",
+      "catalogueFormat": "upperRoman",
+      "catalogueIndependent": false,
+      "catalogueStart": 0,
+      "clean": false,
+      "enabled": true,
+      "evenPosition": "center",
+      "firstPage": false,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 21
+      },
+      "formatExisting": false,
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "oddPosition": "center",
+      "pageNumFormat": "decimal",
+      "pageNumStart": 0,
+      "position": "center",
+      "prefaceEndKeyword": "",
+      "prefaceFormat": "upperRoman",
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      },
+      "style": "plain"
+    },
+    "footnote": {
+      "alignment": "left",
+      "clean": false,
+      "cleanLineBreaks": false,
+      "enabled": false,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 18
+      },
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "numFormat": "decimal",
+      "openHyperlink": null,
+      "refSeparator": null,
+      "refSize": 18,
+      "restart": "eachPage",
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      },
+      "start": 1
+    },
+    "fund": {
+      "alignment": "left",
+      "alignmentEn": "left",
+      "clean": false,
+      "contentFont": null,
+      "enabled": true,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 18
+      },
+      "fontEn": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 18
+      },
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "indEn": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "labelFont": null,
+      "labelText": "",
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      },
+      "rowSpacingEn": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      }
+    },
+    "heading": {
+      "alignment": "center",
+      "autoAdd": true,
+      "autoPageSect": false,
+      "bottomBorder": true,
+      "bottomBorderSize": 8,
+      "clean": false,
+      "enabled": true,
+      "evenFallbackText": "",
+      "evenLeft": "",
+      "evenRight": "",
+      "evenTemplate": "",
+      "evenText": "",
+      "evenVisible": true,
+      "fallbackText": "华中科技大学博士学位论文",
+      "firstPage": false,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 32
+      },
+      "leftText": "",
+      "oddLeft": "",
+      "oddRight": "",
+      "oddTemplate": "",
+      "oddVisible": true,
+      "prefaceEnabled": false,
+      "prefaceEvenLeft": "",
+      "prefaceEvenRight": "",
+      "prefaceEvenTemplate": "",
+      "prefaceFallbackText": "",
+      "prefaceOddLeft": "",
+      "prefaceOddRight": "",
+      "prefaceOddTemplate": "",
+      "prefaceTemplate": "center",
+      "prefaceText": "",
+      "rightText": "",
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      },
+      "template": "styleref_center",
+      "text": ""
+    },
+    "image": {
+      "alignment": "center",
+      "autoCaption": false,
+      "captionAlignment": "",
+      "captionFont": null,
+      "captionFontEn": null,
+      "captionInd": null,
+      "captionKeepBilingualTogether": false,
+      "captionNumbering": "continuous",
+      "captionPosition": "below",
+      "captionPrefix": "图",
+      "captionPreserveNumbering": false,
+      "captionRowSpacing": null,
+      "clean": false,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 21
+      },
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "normalize": false,
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      }
+    },
+    "keyword": {
+      "clean": false,
+      "contentStyle": {
+        "alignment": "left",
+        "font": {
+          "ascii": "Times New Roman",
+          "eastAsia": "宋体",
+          "isBold": null,
+          "sz": 24
+        },
+        "fontEn": {
+          "ascii": "Times New Roman",
+          "eastAsia": "Times New Roman",
+          "isBold": null,
+          "sz": 24
+        },
+        "ind": {
+          "firstLineChars": 0,
+          "hanging": null,
+          "left": 0,
+          "right": 0
+        },
+        "rowSpacing": {
+          "after": 0,
+          "afterLine": 0,
+          "before": 0,
+          "beforeLine": 0,
+          "line": 360,
+          "lineRule": "auto"
+        }
+      },
+      "enabled": true,
+      "labelStyle": {
+        "alignment": "left",
+        "font": {
+          "ascii": "Times New Roman",
+          "eastAsia": "黑体",
+          "isBold": true,
+          "sz": 24
+        },
+        "fontEn": {
+          "ascii": "Times New Roman",
+          "eastAsia": "Times New Roman",
+          "isBold": true,
+          "sz": 24
+        },
+        "ind": {
+          "firstLineChars": 0,
+          "hanging": null,
+          "left": 0,
+          "right": 0
+        },
+        "rowSpacing": {
+          "after": 0,
+          "afterLine": 0,
+          "before": 0,
+          "beforeLine": 0,
+          "line": 360,
+          "lineRule": "auto"
+        }
+      },
+      "labelText": "关键词：",
+      "labelTextEn": "Keywords:"
+    },
+    "layouts": [],
+    "level1": {
+      "alignment": "center",
+      "breakType": "page",
+      "clean": false,
+      "enabled": true,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "黑体",
+        "isBold": true,
+        "sz": 32
+      },
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "pageBreakBefore": true,
+      "rowSpacing": {
+        "after": 400,
+        "afterLine": 0,
+        "before": 400,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      }
+    },
+    "level2": {
+      "alignment": "left",
+      "breakType": "page",
+      "clean": false,
+      "enabled": true,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "黑体",
+        "isBold": true,
+        "sz": 28
+      },
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "pageBreakBefore": false,
+      "rowSpacing": {
+        "after": 140,
+        "afterLine": 0,
+        "before": 280,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      }
+    },
+    "level3": {
+      "alignment": "left",
+      "breakType": "page",
+      "clean": false,
+      "enabled": true,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "黑体",
+        "isBold": true,
+        "sz": 26
+      },
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "pageBreakBefore": false,
+      "rowSpacing": {
+        "after": 140,
+        "afterLine": 0,
+        "before": 280,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      }
+    },
+    "mixedHeadings": {
+      "enabled": false,
+      "rules": []
+    },
+    "pageLayout": {
+      "footerHeight": 1.3,
+      "gutter": 0,
+      "headerHeight": 1.6,
+      "marginBottom": 2.9,
+      "marginLeft": 2.8,
+      "marginRight": 2.8,
+      "marginTop": 3,
+      "orientation": "portrait",
+      "pageHeight": 0,
+      "pageWidth": 0,
+      "paperSize": "A4"
+    },
+    "ref": {
+      "compress": false,
+      "enabled": false,
+      "font": {
+        "ascii": "",
+        "eastAsia": "",
+        "isBold": null,
+        "sz": null
+      },
+      "superLowScript": "superscript",
+      "wrapWithBrackets": false
+    },
+    "reference": {
+      "alignment": "both",
+      "clean": false,
+      "enabled": true,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 21
+      },
+      "formatExisting": true,
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "openHyperlink": null,
+      "refSeparator": null,
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 300,
+        "lineRule": "auto"
+      },
+      "style": "Bibliography",
+      "title": "参考文献"
+    },
+    "school": {
+      "alignment": "center",
+      "alignmentEn": "center",
+      "clean": false,
+      "contentFont": null,
+      "enabled": true,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 21
+      },
+      "fontEn": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 21
+      },
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "indEn": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "labelFont": null,
+      "labelText": "",
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      },
+      "rowSpacingEn": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      }
+    },
+    "table": {
+      "alignment": "left",
+      "autoCaption": false,
+      "autoWidth": false,
+      "captionAlignment": "",
+      "captionFont": null,
+      "captionFontEn": null,
+      "captionInd": null,
+      "captionKeepBilingualTogether": false,
+      "captionNumbering": "continuous",
+      "captionPosition": "above",
+      "captionPrefix": "表",
+      "captionPreserveNumbering": false,
+      "captionRowSpacing": null,
+      "clean": false,
+      "enabled": true,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "宋体",
+        "isBold": null,
+        "sz": 21
+      },
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "isSanXianTable": false,
+      "normalize": false,
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 0,
+        "before": 0,
+        "beforeLine": 0,
+        "line": 240,
+        "lineRule": "auto"
+      },
+      "style": "TableNormal"
+    },
+    "title": {
+      "alignment": "center",
+      "alignmentEn": "center",
+      "clean": false,
+      "contentFont": null,
+      "enabled": true,
+      "font": {
+        "ascii": "Times New Roman",
+        "eastAsia": "黑体",
+        "isBold": true,
+        "sz": 36
+      },
+      "fontEn": {
+        "ascii": "Times New Roman",
+        "eastAsia": "黑体",
+        "isBold": true,
+        "sz": 36
+      },
+      "ind": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "indEn": {
+        "firstLineChars": 0,
+        "hanging": null,
+        "left": 0,
+        "right": 0
+      },
+      "labelFont": null,
+      "labelText": "",
+      "rowSpacing": {
+        "after": 0,
+        "afterLine": 50,
+        "before": 0,
+        "beforeLine": 100,
+        "line": 240,
+        "lineRule": "auto"
+      },
+      "rowSpacingEn": {
+        "after": 0,
+        "afterLine": 50,
+        "before": 0,
+        "beforeLine": 100,
+        "line": 240,
+        "lineRule": "auto"
+      }
+    }
+  }
+}
