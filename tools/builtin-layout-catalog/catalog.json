@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T03:56:44Z",
+  "generated_at": "2026-12-02T03:43:02Z",
   "items": [
     {
       "id": "tsinghua-thesis",
       "kind": "school",
       "category": "general",
-      "title": "清华大学研究生学位论文",
+      "title": "清华大学研究生学位文稿",
       "summary": "依据清华 TUNA 维护的 thuthesis 模板整理：A4 四边 3 cm 页边距，正文小四宋体、20 磅固定行距，章标题黑体三号居中，节标题黑体四号，小节标题黑体 13 磅，页眉章标题五号居中，页码五号居中、前置部分用罗马数字。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -18,11 +18,11 @@
         "degree_level": "研究生",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "研究生",
         "LaTeX 模板"
       ],
@@ -37,14 +37,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/tuna/thuthesis",
         "verified_at": "2026-12-01T02:00:45Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "ustc-thesis",
       "kind": "school",
       "category": "general",
-      "title": "中国科学技术大学研究生学位论文",
+      "title": "中国科学技术大学研究生学位文稿",
       "summary": "依据中国科学技术大学 ustctug 维护的 ustcthesis 模板整理：上下边距 2.54 cm、左右 3.17 cm，正文小四宋体、20 磅固定行距，章标题黑体三号居中，节标题黑体四号，小节标题黑体 13 磅，页眉章标题五号居中，页码五号居中、前置部分用罗马数字。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -56,11 +56,11 @@
         "degree_level": "研究生",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "研究生",
         "LaTeX 模板"
       ],
@@ -75,14 +75,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/ustctug/ustcthesis",
         "verified_at": "2026-12-01T02:00:45Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "hit-thesis",
       "kind": "school",
       "category": "general",
-      "title": "哈尔滨工业大学研究生学位论文（哈尔滨本部）",
+      "title": "哈尔滨工业大学研究生学位文稿（哈尔滨本部）",
       "summary": "依据哈尔滨工业大学 hithesis 模板整理：版心 150×236 mm，页边距上下 3.05 cm、左右 3 cm，正文小四宋体、20.5 磅固定行距，章标题黑体小二居中，节标题黑体 15 磅加粗、小节标题黑体 14 磅加粗，页眉章标题小五居中，页码小五居中。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -94,11 +94,11 @@
         "degree_level": "研究生",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "研究生",
         "LaTeX 模板"
       ],
@@ -113,14 +113,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/hithesis/hithesis",
         "verified_at": "2026-12-01T02:00:45Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "seu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "东南大学硕士学位论文",
+      "title": "东南大学硕士学位文稿",
       "summary": "依据东南大学 seuthesis-word Word 模板整理：A4 四边 2 cm 页边距，正文小四宋体、1.5 倍行距，章标题黑体三号加粗居中，节标题宋体四号加粗，小节标题黑体小四，扉页与前置页眉为校名、正文页眉引用章标题，页码小五居中。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -132,11 +132,11 @@
         "degree_level": "硕士",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "硕士",
         "Word 模板"
       ],
@@ -151,14 +151,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/seuthesis-word/seuthesis-word.github.io",
         "verified_at": "2026-12-01T02:00:45Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "nju-thesis",
       "kind": "school",
       "category": "general",
-      "title": "南京大学学位论文",
+      "title": "南京大学学位文稿",
       "summary": "依据南京大学 njuthesis 模板整理：A4 上下边距 3.5 cm、左右 3.2 cm，正文小四宋体、约 20 磅行距，章标题一号黑体居中，节标题小二加粗、小节三号加粗，摘要标题小三黑体；模板原版页码在页眉外侧，当前版本页码统一放在页脚。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -170,11 +170,11 @@
         "degree_level": "研究生",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "研究生",
         "LaTeX 模板"
       ],
@@ -189,14 +189,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/njuhan/njuthesis-nju-thesis-template",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "tongji-thesis",
       "kind": "school",
       "category": "general",
-      "title": "同济大学本科毕业设计（论文）",
+      "title": "同济大学本科毕业设计",
       "summary": "依据同济大学本科 tongjithesis 模板整理：A4 上边距 4 cm、下 2.7 cm、左 3.3 cm、右 1.8 cm，正文小四宋体、1.5 倍行距，章标题小三黑体居中、节与小节小四黑体，摘要标题小三黑体，页码居中小四；模板原版页眉带校名图片与外栏排版，当前以居中固定页眉代替。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -208,11 +208,11 @@
         "degree_level": "本科",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "本科",
         "LaTeX 模板"
       ],
@@ -227,15 +227,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/TJ-CSCCG/TongjiThesis",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "xjtu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "西安交通大学博士学位论文",
-      "summary": "依据西安交通大学 XJTU-thesis 模板（默认博士）整理：A4 上边距 2.1 cm、下 2 cm、左右 2.6 cm，正文小四宋体、约 1.3 倍行距，章标题三号居中、节小三、小节四号，页眉奇数页章标题、偶数页校名与论文类型，页码小五号、前置部分罗马数字；模板原版页码靠页脚外侧，当前版本统一居中。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "西安交通大学博士学位文稿",
+      "summary": "依据西安交通大学 XJTU-thesis 模板（默认博士）整理：A4 上边距 2.1 cm、下 2 cm、左右 2.6 cm，正文小四宋体、约 1.3 倍行距，章标题三号居中、节小三、小节四号，页眉奇数页章标题、偶数页校名与文稿类型，页码小五号、前置部分罗马数字；模板原版页码靠页脚外侧，当前版本统一居中。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -246,11 +246,11 @@
         "degree_level": "博士",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "博士",
         "LaTeX 模板"
       ],
@@ -265,15 +265,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/obster-y/XJTU-thesis",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "ecnu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "华东师范大学硕士学位论文",
-      "summary": "依据华东师范大学 dissertation 模板整理：版心 150×230 mm，正文小四宋体、固定 25 磅行距，章标题三号黑体居中、节标题四号黑体、小节小四黑体，页眉为校名与论文类型，页码居中五号、前置部分罗马数字；页边距由模板版心推算。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "华东师范大学硕士学位文稿",
+      "summary": "依据华东师范大学 dissertation 模板整理：版心 150×230 mm，正文小四宋体、固定 25 磅行距，章标题三号黑体居中、节标题四号黑体、小节小四黑体，页眉为校名与文稿类型，页码居中五号、前置部分罗马数字；页边距由模板版心推算。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -284,11 +284,11 @@
         "degree_level": "硕士",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "硕士",
         "LaTeX 模板"
       ],
@@ -303,15 +303,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/DeepTrial/ECNU-Dissertations-Latex-Template",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "npu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "西北工业大学博士学位论文",
-      "summary": "依据西北工业大学 yanputhesis 模板（默认博士）整理：A4 上下边距 2.54 cm、左右 2.5 cm，正文小四宋体、单倍行距，章标题三号黑体居中、节标题四号黑体、小节 13 磅黑体；页眉奇数页章标题、偶数页校名与论文类型，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "西北工业大学博士学位文稿",
+      "summary": "依据西北工业大学 yanputhesis 模板（默认博士）整理：A4 上下边距 2.54 cm、左右 2.5 cm，正文小四宋体、单倍行距，章标题三号黑体居中、节标题四号黑体、小节 13 磅黑体；页眉奇数页章标题、偶数页校名与文稿类型，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -322,11 +322,11 @@
         "degree_level": "博士",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "博士",
         "LaTeX 模板"
       ],
@@ -341,14 +341,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/NWPUMetaphysicsOffice/Yet-Another-LaTeX-Template-for-NPU-Thesis",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "cqu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "重庆大学学位论文",
+      "title": "重庆大学学位文稿",
       "summary": "依据重庆大学 cquthesis 模板整理：A4 上边距 3 cm、下 2.8 cm、左右 2.5 cm 并预留 1 cm 装订线，正文小四宋体、20 磅固定行距，章标题三号黑体居中、节标题小三、小节四号，页眉小五章标题、页码居中小五。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -360,11 +360,11 @@
         "degree_level": "研究生",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "研究生",
         "LaTeX 模板"
       ],
@@ -379,14 +379,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/nanmu42/CQUThesis",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "xdu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "西安电子科技大学学位论文",
+      "title": "西安电子科技大学学位文稿",
       "summary": "依据西安电子科技大学 XDUthesis 模板整理：A4 左边距 4 cm、右 3 cm、上 3 cm、下 2 cm，正文小四宋体、20 磅固定行距，章标题三号黑体居中、节标题四号宋体居中、小节小四宋体，页眉五号章标题；模板原版页码在页眉外侧，当前版本页码统一放在页脚。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -398,11 +398,11 @@
         "degree_level": "研究生",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "研究生",
         "LaTeX 模板"
       ],
@@ -417,15 +417,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/StickCui/XDUthesis-personal",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "shu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "上海大学博士学位论文",
-      "summary": "依据上海大学 shuthesis 模板（示例为博士）整理：A4 上边距 3 cm、下 2.6 cm、左右 2.8 cm，正文小四宋体、23 磅固定行距，章标题小二黑体居中、节标题三号、小节四号，页眉小五校名与论文类型、页码居中五号；模板同时支持本科与硕士，参数以博士示例为准。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "上海大学博士学位文稿",
+      "summary": "依据上海大学 shuthesis 模板（示例为博士）整理：A4 上边距 3 cm、下 2.6 cm、左右 2.8 cm，正文小四宋体、23 磅固定行距，章标题小二黑体居中、节标题三号、小节四号，页眉小五校名与文稿类型、页码居中五号；模板同时支持本科与硕士，参数以博士示例为准。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -436,11 +436,11 @@
         "degree_level": "博士",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "博士",
         "LaTeX 模板"
       ],
@@ -455,14 +455,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/BlueFisher/shuthesis",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "swjtu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "西南交通大学学位论文",
+      "title": "西南交通大学学位文稿",
       "summary": "依据西南交通大学 swjtuThesis 模板整理：A4 上下边距 3.5 cm、左右 3 cm，正文小四宋体、1.35 倍行距，章标题三号黑体居中、节与小节四号黑体，页眉小五章标题、页码居中小五。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -474,11 +474,11 @@
         "degree_level": "研究生",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "研究生",
         "LaTeX 模板"
       ],
@@ -493,15 +493,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/Sophie10001b/swjtuThesisV3.0",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "nuaa-thesis",
       "kind": "school",
       "category": "general",
-      "title": "南京航空航天大学学位论文",
-      "summary": "依据南京航空航天大学 nuaathesis 模板整理：A4 上边距 3.3 cm、下 3.3 cm、左 3 cm、右 2.8 cm，正文小四宋体、1.5 倍行距，章标题 15 磅黑体居中、节标题四号、小节小四，页眉小五校名与论文类型、页码靠右小五；模板同时覆盖本科与研究生，参数以研究生版为准。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "南京航空航天大学学位文稿",
+      "summary": "依据南京航空航天大学 nuaathesis 模板整理：A4 上边距 3.3 cm、下 3.3 cm、左 3 cm、右 2.8 cm，正文小四宋体、1.5 倍行距，章标题 15 磅黑体居中、节标题四号、小节小四，页眉小五校名与文稿类型、页码靠右小五；模板同时覆盖本科与研究生，参数以研究生版为准。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -512,11 +512,11 @@
         "degree_level": "研究生",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "研究生",
         "LaTeX 模板"
       ],
@@ -531,15 +531,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/nuaatug/nuaathesis",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "snnu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "陕西师范大学博士学位论文",
-      "summary": "依据陕西师范大学 yk-snnu-thesis 模板整理：A4 上下边距分别 4.3 cm 与 3.1 cm、左右各 3 cm，正文小四宋体、约 20 磅行距，章标题三号居中、节标题小三、小节四号，页眉奇数页章标题、偶数页校名与论文类型，页码居中小五号。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "陕西师范大学博士学位文稿",
+      "summary": "依据陕西师范大学 yk-snnu-thesis 模板整理：A4 上下边距分别 4.3 cm 与 3.1 cm、左右各 3 cm，正文小四宋体、约 20 磅行距，章标题三号居中、节标题小三、小节四号，页眉奇数页章标题、偶数页校名与文稿类型，页码居中小五号。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -550,11 +550,11 @@
         "degree_level": "博士",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "博士",
         "LaTeX 模板"
       ],
@@ -569,15 +569,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/yykphy/yk-snnu-thesis",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "scut-thesis",
       "kind": "school",
       "category": "general",
-      "title": "华南理工大学硕士学位论文",
-      "summary": "依据华南理工大学 scutthesis 模板（示例为硕士）整理：A4 四边 2.5 cm 页边距，正文小四宋体、约 23.5 磅行距，章标题小二黑体居中、节标题小三黑体、小节四号黑体，页眉奇数页章标题、偶数页校名与论文类型并带加粗下框线，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "华南理工大学硕士学位文稿",
+      "summary": "依据华南理工大学 scutthesis 模板（示例为硕士）整理：A4 四边 2.5 cm 页边距，正文小四宋体、约 23.5 磅行距，章标题小二黑体居中、节标题小三黑体、小节四号黑体，页眉奇数页章标题、偶数页校名与文稿类型并带加粗下框线，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -588,11 +588,11 @@
         "degree_level": "硕士",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "硕士",
         "LaTeX 模板"
       ],
@@ -607,14 +607,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/mengchaoheng/SCUT_thesis",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "sustech-thesis",
       "kind": "school",
       "category": "general",
-      "title": "南方科技大学研究生学位论文",
+      "title": "南方科技大学研究生学位文稿",
       "summary": "依据南方科技大学 sustechthesis 模板（thuthesis 派生）整理：A4 四边 3 cm 页边距，正文小四宋体、20 磅固定行距，章标题三号黑体居中、节标题 14 磅黑体、小节 13 磅黑体，页眉章标题五号居中，页码居中五号、前置部分罗马数字。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -626,11 +626,11 @@
         "degree_level": "研究生",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "研究生",
         "LaTeX 模板"
       ],
@@ -645,15 +645,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/SUSTech-CRA/sustech-master-thesis",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "bjfu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "北京林业大学本科毕业论文",
-      "summary": "依据北京林业大学 BJFUThesis 模板整理：A4 上边距 3 cm、下 2.5 cm、左 3 cm、右 2.5 cm，正文小四宋体、约 19.5 磅行距，章标题小三宋体加粗居中、节标题四号加粗、小节小四加粗，页眉居中固定校名与论文类型并带细下框线，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "北京林业大学本科学位文稿",
+      "summary": "依据北京林业大学 BJFUThesis 模板整理：A4 上边距 3 cm、下 2.5 cm、左 3 cm、右 2.5 cm，正文小四宋体、约 19.5 磅行距，章标题小三宋体加粗居中、节标题四号加粗、小节小四加粗，页眉居中固定校名与文稿类型并带细下框线，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -664,11 +664,11 @@
         "degree_level": "本科",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "本科",
         "LaTeX 模板"
       ],
@@ -683,14 +683,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/DeeDive/BJFUThesis",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "shnu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "上海师范大学硕士学位论文",
+      "title": "上海师范大学硕士学位文稿",
       "summary": "依据上海师范大学 shnuthesis 模板（默认硕士、理科版）整理：A4 四边 3 cm 页边距，正文小四宋体、约 19.5 磅行距，章标题 20 磅黑体居中、节标题小三黑体、小节四号黑体，页眉章标题五号居中并带细下框线；模板原版页码在页脚外侧，当前版本页码统一居中。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -702,11 +702,11 @@
         "degree_level": "硕士",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "硕士",
         "LaTeX 模板"
       ],
@@ -721,14 +721,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/andy123t/shnuthesis",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "ccu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "台湾中正大学学位论文",
+      "title": "台湾中正大学学位文稿",
       "summary": "依据台湾中正大学 CCU-Thesis 模板（默认硕士）整理：A4 上下边距 2.54 cm、左右 3.17 cm，正文小四宋体、1.5 倍行距，章标题 20 磅加粗居中、节标题约 14.4 磅加粗、小节小四加粗，模板原版无页眉、页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
@@ -740,11 +740,11 @@
         "degree_level": "硕士",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "硕士",
         "LaTeX 模板"
       ],
@@ -759,15 +759,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/anlit75/CCU-Thesis-LaTeX-Template",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "scu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "四川大学本科毕业论文（设计）",
-      "summary": "依据四川大学本科 Word 模板整理：A4 上边距 2.5 cm、下 2.5 cm、左 2.5 cm、右 2 cm，正文小四宋体、20 磅固定行距，章标题小三黑体加粗居中、节标题四号黑体加粗居中、小节小四楷体加粗，页眉居中五号校名与论文类型，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "四川大学本科学位文稿（设计）",
+      "summary": "依据四川大学本科 Word 模板整理：A4 上边距 2.5 cm、下 2.5 cm、左 2.5 cm、右 2 cm，正文小四宋体、20 磅固定行距，章标题小三黑体加粗居中、节标题四号黑体加粗居中、小节小四楷体加粗，页眉居中五号校名与文稿类型，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -778,11 +778,11 @@
         "degree_level": "本科",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "本科",
         "Word 模板"
       ],
@@ -797,15 +797,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/SunnyHaze/scu-thesis-template",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "bjut-thesis",
       "kind": "school",
       "category": "general",
-      "title": "北京工业大学硕士学位论文",
-      "summary": "依据北京工业大学 BJUTLATEX 模板整理：A4 上下边距 2.54 cm、左右 3.17 cm，正文小四宋体、20 磅固定行距，章标题三号黑体居中、节标题四号黑体、小节小四黑体，页眉奇数页章标题、偶数页校名与论文类型并带细下框线，页码居中五号并带短横线。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "北京工业大学硕士学位文稿",
+      "summary": "依据北京工业大学 BJUTLATEX 模板整理：A4 上下边距 2.54 cm、左右 3.17 cm，正文小四宋体、20 磅固定行距，章标题三号黑体居中、节标题四号黑体、小节小四黑体，页眉奇数页章标题、偶数页校名与文稿类型并带细下框线，页码居中五号并带短横线。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -816,11 +816,11 @@
         "degree_level": "硕士",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "硕士",
         "LaTeX 模板"
       ],
@@ -835,15 +835,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/bjut-swift/BJUTLATEX",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "lzu-thesis",
       "kind": "school",
       "category": "general",
-      "title": "兰州大学研究生学位论文",
-      "summary": "依据兰州大学 LZUThesis2020 模板（研究生版）整理：A4 上边距 3 cm、下 2.54 cm、左右 3.17 cm，正文小四宋体、约 20 磅行距，章标题三号黑体加粗居中、节标题四号黑体、小节小四黑体，页眉小五宋体左侧校名与论文类型、右侧论文题目并带文武线，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "兰州大学研究生学位文稿",
+      "summary": "依据兰州大学 LZUThesis2020 模板（研究生版）整理：A4 上边距 3 cm、下 2.54 cm、左右 3.17 cm，正文小四宋体、约 20 磅行距，章标题三号黑体加粗居中、节标题四号黑体、小节小四黑体，页眉小五宋体左侧校名与文稿类型、右侧文稿题名并带文武线，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -854,11 +854,11 @@
         "degree_level": "研究生",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "研究生",
         "LaTeX 模板"
       ],
@@ -873,15 +873,15 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/yuhldr/LZUThesis2020",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "hust-phd-thesis",
       "kind": "school",
       "category": "general",
-      "title": "华中科技大学博士学位论文",
-      "summary": "依据华中科技大学 HUST-PhD-Thesis 模板整理：A4 上边距 3 cm、下约 2.9 cm、左右 2.8 cm，正文小四宋体、约 23 磅行距，章标题三号黑体加粗居中、节标题四号黑体加粗、小节 13 磅黑体加粗，页眉三号楷体加粗校名与论文类型并带双线，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "title": "华中科技大学博士学位文稿",
+      "summary": "依据华中科技大学 HUST-PhD-Thesis 模板整理：A4 上边距 3 cm、下约 2.9 cm、左右 2.8 cm，正文小四宋体、约 23 磅行距，章标题三号黑体加粗居中、节标题四号黑体加粗、小节 13 磅黑体加粗，页眉三号楷体加粗校名与文稿类型并带双线，页码居中五号。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "thesis",
       "profile_id": "thesis.default",
       "scope": {
@@ -892,11 +892,11 @@
         "degree_level": "博士",
         "year_from": 2026,
         "year_to": 2026,
-        "use_stage": "学位论文",
+        "use_stage": "学位文稿",
         "locale": "zh-CN"
       },
       "tags": [
-        "学位论文",
+        "学位文稿",
         "博士",
         "LaTeX 模板"
       ],
@@ -911,14 +911,14 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/XinzeZhang/HUST-PhD-Thesis-Latex",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
       "id": "iclr-conference",
       "kind": "journal",
       "category": "engineering",
-      "title": "ICLR 会议论文",
+      "title": "ICLR 会议稿",
       "summary": "依据 ICLR 官方 Master-Template 整理：Letter 纸张、单栏排版，左右边距各约 3.8 cm，正文 11 磅 Times 单倍行距，章标题 12 磅小型大写左对齐，模板原版无页眉与页码。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "journal",
       "profile_id": "journal.default",
@@ -949,7 +949,7 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/ICLR/Master-Template",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
@@ -957,7 +957,7 @@
       "kind": "journal",
       "category": "engineering",
       "title": "中国科学：信息科学",
-      "summary": "依据《中国科学：信息科学》SCIS2023 模板整理：单栏排版，纸面 21 × 28 cm、版心宽 16 cm，正文 10 磅宋体、约 15.6 磅行距，章标题 12 磅黑体加粗、节与小节 10 磅黑体加粗，页眉小五作者标记与论文题名并带细线、页码小五；模板原版页码在页脚两侧，当前版本统一居中。试行条目，真机排版与 WPS 视觉核验待补充。",
+      "summary": "依据《中国科学：信息科学》SCIS2023 模板整理：单栏排版，纸面 21 × 28 cm、版心宽 16 cm，正文 10 磅宋体、约 15.6 磅行距，章标题 12 磅黑体加粗、节与小节 10 磅黑体加粗，页眉小五作者标记与文稿题名并带细线、页码小五；模板原版页码在页脚两侧，当前版本统一居中。试行条目，真机排版与 WPS 视觉核验待补充。",
       "doc_type": "journal",
       "profile_id": "journal.default",
       "scope": {
@@ -987,7 +987,7 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/ProgramFan/ssi-template",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
@@ -1025,7 +1025,7 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/CodingYuanLiu/JOS-Template",
         "verified_at": "2026-12-01T02:58:35Z",
-        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实论文试排、内容保护核对与 WPS 视觉验收待补充。"
+        "note": "试行发布：参数取自模板仓库当前版本，已完成严格配置校验；真实文稿试排、内容保护核对与 WPS 视觉验收待补充。"
       }
     },
     {
@@ -1064,7 +1064,7 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/ddddavid-he/LaTeXTemplate_ActaPhysicaSinica",
         "verified_at": "2026-12-01T03:56:44Z",
-        "note": "版面参数逐项取自模板仓库当前版 acta_physica_sinica.sty 与 template.tex（geometry 四边 2 cm、linespread 1.5、ctexset 标题层级）；单栏为模板原状，出版版为双栏。尚未做真实论文试排、内容保护核对与 WPS 视觉验收。"
+        "note": "版面参数逐项取自模板仓库当前版 acta_physica_sinica.sty 与 template.tex（geometry 四边 2 cm、linespread 1.5、ctexset 标题层级）；单栏为模板原状，出版版为双栏。尚未做真实文稿试排、内容保护核对与 WPS 视觉验收。"
       }
     },
     {
@@ -1103,7 +1103,7 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/LittleYe233/CJOME-latex-template",
         "verified_at": "2026-12-01T03:56:44Z",
-        "note": "参数取自 chinese-journal-of-mechanical-engineering.cls（geometry 0.77 in/0.85 in、titleformat 与 fancyhdr 设置）。模板未设页码，这里补页脚居中页码；标题 14.4 磅取 14.5 磅。尚未做真实论文试排、内容保护核对与 WPS 视觉验收。"
+        "note": "参数取自 chinese-journal-of-mechanical-engineering.cls（geometry 0.77 in/0.85 in、titleformat 与 fancyhdr 设置）。模板未设页码，这里补页脚居中页码；标题 14.4 磅取 14.5 磅。尚未做真实文稿试排、内容保护核对与 WPS 视觉验收。"
       }
     },
     {
@@ -1142,7 +1142,7 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://ctan.org/pkg/elsarticle",
         "verified_at": "2026-12-01T03:56:44Z",
-        "note": "参数取自 elsarticle 3.5（elsarticle.dtx）jtype=3 单栏页面设置与标题定义；斜体标题在版式中按不加粗录入。尚未做真实论文试排、内容保护核对与 WPS 视觉验收。"
+        "note": "参数取自 elsarticle 3.5（elsarticle.dtx）jtype=3 单栏页面设置与标题定义；斜体标题在版式中按不加粗录入。尚未做真实文稿试排、内容保护核对与 WPS 视觉验收。"
       }
     },
     {
@@ -1181,7 +1181,7 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/JmlrOrg/jmlr-style-file",
         "verified_at": "2026-12-01T03:56:44Z",
-        "note": "参数取自 JmlrOrg/jmlr-style-file 当前版 jmlr2e.sty（oddsidemargin .25in、textwidth 6in、textheight 8.5in、section/subsection 定义）与官方 sample.tex 的 11 pt 设置；三级小型大写在 Word 版式中按不加粗录入。尚未做真实论文试排、内容保护核对与 WPS 视觉验收。"
+        "note": "参数取自 JmlrOrg/jmlr-style-file 当前版 jmlr2e.sty（oddsidemargin .25in、textwidth 6in、textheight 8.5in、section/subsection 定义）与官方 sample.tex 的 11 pt 设置；三级小型大写在 Word 版式中按不加粗录入。尚未做真实文稿试排、内容保护核对与 WPS 视觉验收。"
       }
     },
     {
@@ -1220,7 +1220,7 @@
         "wps_visual_accepted": false,
         "evidence_url": "https://github.com/myst-templates/springer",
         "verified_at": "2026-12-01T03:56:44Z",
-        "note": "参数取自 sn-jnl.cls 单栏分支的 geometry（top 26 mm、text 31 pc×194.25 mm、footskip 10 mm），并用官方示例 PDF 核对正文块底 220 mm、页码 228 mm；类文件为 Springer Nature 官方 sn-jnl.cls 的公开镜像副本。底部预留区域按模板保留。尚未做真实论文试排、内容保护核对与 WPS 视觉验收。"
+        "note": "参数取自 sn-jnl.cls 单栏分支的 geometry（top 26 mm、text 31 pc×194.25 mm、footskip 10 mm），并用官方示例 PDF 核对正文块底 220 mm、页码 228 mm；类文件为 Springer Nature 官方 sn-jnl.cls 的公开镜像副本。底部预留区域按模板保留。尚未做真实文稿试排、内容保护核对与 WPS 视觉验收。"
       }
     }
   ]
